@@ -1,0 +1,42 @@
+{
+  "month": "2026-11",
+  "observedDays": 30,
+  "listings": 592,
+  "alive": 513,
+  "aliveRate": 0.867,
+  "medianAliveDays": 85,
+  "wentDead": 66,
+  "recovered": 34,
+  "urlChanged": 0,
+  "urlChangedRate": 0,
+  "byCategory": {
+    "tera": {
+      "alive": 4,
+      "listings": 5
+    },
+    "other": {
+      "alive": 1,
+      "listings": 1
+    },
+    "lineage": {
+      "alive": 428,
+      "listings": 493
+    },
+    "maplestory": {
+      "alive": 15,
+      "listings": 18
+    },
+    "ragnarok-online": {
+      "alive": 62,
+      "listings": 72
+    },
+    "game-server-hosting": {
+      "alive": 3,
+      "listings": 3
+    }
+  },
+  "capturedAt": "2026-12-02",
+  "source": "https://www.hiddenhosts.com/uptime",
+  "method": "https://www.hiddenhosts.com/methodology",
+  "license": "CC BY 4.0"
+}
